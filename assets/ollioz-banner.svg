@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+<title id="title">ollioz</title><desc id="description">An editorial wordmark and cobalt geometric emblem. Weird ideas. Real builds.</desc>
+<rect width="1200" height="360" rx="18" fill="#F2F1EB"/>
+<rect x="824" width="376" height="360" rx="18" fill="#263FFD"/>
+<path d="M824 0H842V360H824Z" fill="#263FFD"/>
+<path d="M844 40H1160V320H844Z" stroke="#E1E5FF" stroke-opacity=".4" fill="none"/>
+<g fill="none" stroke="#F2F1EB" stroke-width="23" stroke-linecap="square" stroke-linejoin="miter">
+<rect x="887" y="106" width="126" height="126" rx="63"/>
+<path d="M1020 117H1117L1025 220H1123"/>
+</g>
+<path d="M1041 80L1141 80" stroke="#E1E5FF" stroke-opacity=".65" stroke-width="2"/>
+<path d="M870 280L970 280" stroke="#E1E5FF" stroke-opacity=".65" stroke-width="2"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="54" y="62" fill="#15171C" font-size="21" font-weight="600">Independent creative lab</text>
+<text x="43" y="205" font-size="150" font-weight="700" letter-spacing="-3" fill="#15171C">ollioz.</text>
+<path d="M54 235H758" stroke="#15171C" stroke-width="1.5"/>
+<text x="54" y="288" font-size="30" fill="#15171C" font-weight="600">weird ideas. real builds.</text>
+<text x="54" y="325" font-size="18" fill="#42454B">Apps / games / tools</text>
+</g>
+</svg>
