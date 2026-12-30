@@ -16,6 +16,17 @@ I like turning unusual ideas into things you can actually use, play or explore. 
 
 ### in the lab
 
+<table>
+  <tr>
+    <td align="center" width="33%"><h2>21</h2>project families catalogued</td>
+    <td align="center" width="33%"><h2>03</h2>active workstreams</td>
+    <td align="center" width="34%"><h2>04</h2>verified checkpoints</td>
+  </tr>
+</table>
+
+<sub>Production snapshot / 30 Dec 2026 · 6 additional tasks tracked.</sub>
+
+
 | Area | Focus |
 | :--- | :--- |
 | Mobile | Interaction, visual quality and reliable data |
